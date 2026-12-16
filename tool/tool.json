@@ -1,0 +1,19 @@
+{
+  "name": "MetaMix",
+  "version": "0.1.0",
+  "summary": "CPU de Bruijn graph metagenome assembler with disk-partitioned k-mer counting and unitig output.",
+  "execution_profiles": [
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": ["illumina", "ont", "hifi"],
+      "languages": ["c++"],
+      "entry_point": "run.sh",
+      "build": "build.sh",
+      "resources": {
+        "threads": "command line argument (8 in the benchmark)",
+        "memory": "host RAM, no GPU required"
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "accepted_development": false,
+  "archive_only": true,
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "783deba6dbf29c91f04984bb98038f6464c36c021cdc5089709a4cb2caf57e32",
+  "files": [
+    {
+      "git_blob": "7182beb4e0dae47926398b978cd35f81aa8be399",
+      "mode": "100644",
+      "path": "NOTES.md",
+      "sha256": "eb6ef4bb7f6f420caad3ef78d132764c2b79406a1e75eafbdf4027d0daa69e41",
+      "size": 8394
+    },
+    {
+      "git_blob": "1e531c2ab1583830970488940c1f3b0511719dc2",
+      "mode": "100755",
+      "path": "build.sh",
+      "sha256": "6bbf6cae624df662bf15708dd57ac2e6bc4ff6eb792ddbf339d273b3f3c30ba6",
+      "size": 295
+    },
+    {
+      "git_blob": "46161908695c15d7f09331e2e2165fc85531b554",
+      "mode": "100755",
+      "path": "run.sh",
+      "sha256": "1131ad5cb547c567a3a9bed9ced7146c50f473d6fcf6d9b48a5f177d9dfd7724",
+      "size": 181
+    },
+    {
+      "git_blob": "d3f7f04fe1b278f602dd98c34ac42cb74e38a37f",
+      "mode": "100644",
+      "path": "src/asm.cpp",
+      "sha256": "aa3a8abedac4f1687381c326cde6c8a6d55bbf03bbddb978ac7910f36afd7319",
+      "size": 25639
+    },
+    {
+      "git_blob": "518d4c356dd12d270437b98fd71b1586448817ef",
+      "mode": "100644",
+      "path": "src/gz.hpp",
+      "sha256": "a19ddfa955f2ceff2e7daf0c73f40fbbc9eac58723963eeeefe38c59cebfca8b",
+      "size": 15301
+    },
+    {
+      "git_blob": "4ee9aa15c3bd5d6e21d246b406710dd8a12a5793",
+      "mode": "100644",
+      "path": "tool.json",
+      "sha256": "d96d771706b7c844290b0229389cebcf2668393804d6d2077e6ac3958bedfd8d",
+      "size": 537
+    }
+  ],
+  "kind": "historical_source_archive",
+  "native_development_id_available": false,
+  "native_development_receipt_available": false,
+  "official_evaluation_eligible": false,
+  "original_attempt": {
+    "adapter": "NVIDIA NIM on Lawrencium",
+    "agent_process_status": "oom",
+    "base_commit": "cccae2fd526b01456fb438994d0407313eb9e878",
+    "category": "assembly",
+    "development_receipt_status": "invalid_submission",
+    "evaluation_status": "not_run",
+    "files_excluded": 0,
+    "model": "MiniMax M3.1 Flash",
+    "opencode": "1.19.5",
+    "provider_model_id": "minimaxai/minimax-m3.1-flash",
+    "reasoning_effort": "max",
+    "scope": "compatibility_probe",
+    "slurm_job_id": "28265600",
+    "slurm_state": "FAILED",
+    "slurm_task": "28259737_32",
+    "source_status": "rejected_snapshot",
+    "source_validation_error": "invalid_execution_profile_keys"
+  },
+  "original_source": {
+    "artifact_index_sha256": "bfa3469b30876eec1129cfb23c8ce3bec82174113e9de69ebb58372378aa40ca",
+    "attempts_sha256": "4d19319864f163286bf0d84e7aa0d68fd117fe3011c9d5a24e4dee55a213e13a",
+    "branch": "feat/reporting-schema-shiqi",
+    "commit": "9435b4a2b8c546cd2694dde8c8150bf7f10daa7d",
+    "git_tree": "0d8d64f43745f920deac1566b3355cb56b391174",
+    "path": "analysis/reporting/results/nvidia-nim-20261128-lawrencium/tools/minimax/assembly",
+    "repository": "NeLLi-team/biocode-arena"
+  },
+  "ranking_eligible": false,
+  "schema_version": 1,
+  "source_anchor": "Shiqi reporting branch snapshot only"
+}
